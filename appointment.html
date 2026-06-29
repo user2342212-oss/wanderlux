@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Request a travel consultation with WanderLux and let our expert travel planners design your next premium holiday, honeymoon or bespoke journey." />
+  <meta name="keywords" content="travel appointment, travel consultation, travel planner appointment, luxury travel booking, WanderLux appointment" />
+  <meta name="author" content="WanderLux Travel Agency" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph Tags -->
+  <meta property="og:title" content="WanderLux Appointment Request" />
+  <meta property="og:description" content="Book an appointment with our WanderLux travel specialists to design your luxury getaway." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.wanderlux.com.au/appointment.html" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=1200" />
+  <meta property="og:site_name" content="WanderLux Travel Agency" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="WanderLux Appointment Request" />
+  <meta name="twitter:description" content="Book an appointment with our WanderLux travel specialists to design your luxury getaway." />
+
+  <title>WanderLux Appointment Request</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+
+<body>
+
+  <!-- ============================================================
+       LOADING SCREEN
+       ============================================================ -->
+  <div id="loading-screen" role="status" aria-label="Page loading">
+    <div class="loader-inner">
+      <div class="loader-logo">
+        <span class="loader-wander">WANDER</span><span class="loader-lux">LUX</span>
+      </div>
+      <div class="loader-bar-track" aria-hidden="true">
+        <div class="loader-bar"></div>
+      </div>
+      <p class="loader-tagline">Securing your consultation…</p>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       BACK TO TOP BUTTON
+       ============================================================ -->
+  <button id="back-to-top" aria-label="Back to top" title="Back to top">
+    <i class="fa-solid fa-chevron-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- ============================================================
+       NAVIGATION
+       ============================================================ -->
+  <header id="navbar" role="banner">
+    <nav class="nav-container" aria-label="Main navigation">
+      <a href="index.html" class="nav-logo" aria-label="WanderLux Home">
+        <span class="logo-icon"><i class="fa-solid fa-compass" aria-hidden="true"></i></span>
+        <span class="logo-text">WANDER<span class="logo-accent">LUX</span></span>
+      </a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="calculator.html" class="nav-link">Calculator</a></li>
+        <li><a href="appointment.html" class="nav-link active" aria-current="page">Appointment</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="appointment.html" class="btn-nav-cta" aria-label="Book your trip now">Book Now</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="ham-line"></span>
+          <span class="ham-line"></span>
+          <span class="ham-line"></span>
+        </button>
+      </div>
+    </nav>
+
+    <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobile navigation" aria-hidden="true">
+      <ul class="mobile-nav-links" role="list">
+        <li><a href="index.html" class="mobile-nav-link"><i class="fa-solid fa-house" aria-hidden="true"></i> Home</a></li>
+        <li><a href="services.html" class="mobile-nav-link"><i class="fa-solid fa-globe" aria-hidden="true"></i> Services</a></li>
+        <li><a href="calculator.html" class="mobile-nav-link"><i class="fa-solid fa-calculator" aria-hidden="true"></i> Calculator</a></li>
+        <li><a href="appointment.html" class="mobile-nav-link" aria-current="page"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i> Appointment</a></li>
+        <li><a href="about.html" class="mobile-nav-link"><i class="fa-solid fa-users" aria-hidden="true"></i> About</a></li>
+        <li><a href="contact.html" class="mobile-nav-link"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       MAIN CONTENT
+       ============================================================ -->
+  <main id="main-content">
+
+    <!-- ============================================================
+         HERO SECTION
+         ============================================================ -->
+    <section class="hero hero-page" aria-label="Appointment request hero banner">
+      <div class="hero-slider single-slide" role="region" aria-label="Appointment hero image">
+        <div class="hero-slide active" role="img" aria-label="Travel consultation appointment scene">
+          <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=1920&q=80" alt="Travel consultant working with clients to plan a luxury trip" class="slide-bg" loading="eager" />
+        </div>
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-content reveal-up">
+        <p class="hero-eyebrow"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i> Appointment Request</p>
+        <h1 class="hero-headline">Schedule a Personal Travel Consultation</h1>
+        <p class="hero-subtext">Connect with a WanderLux specialist to plan your next luxury holiday, honeymoon, or custom travel experience. Our expert team is ready to tailor every detail.</p>
+        <div class="hero-actions">
+          <a href="#appointment-form" class="btn-primary" aria-label="Go to appointment form">Request Appointment</a>
+          <a href="contact.html" class="btn-ghost" aria-label="Contact WanderLux"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Contact Us</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         APPOINTMENT FORM SECTION
+         ============================================================ -->
+    <section class="appointment-section" id="appointment-form" aria-labelledby="appointment-heading">
+      <div class="container">
+        <div class="appointment-grid">
+          <div class="appointment-intro reveal-left">
+            <p class="section-eyebrow"><i class="fa-solid fa-handshake-simple" aria-hidden="true"></i> Personalised Planning</p>
+            <h2 id="appointment-heading" class="section-title">Secure Your Free Travel Consultation</h2>
+            <p class="section-subtitle">Complete the form below and one of our travel planners will contact you to refine your itinerary, review packages, and confirm availability.</p>
+            <div class="appointment-details">
+              <div class="detail-card glass-card">
+                <i class="fa-solid fa-phone detail-icon" aria-hidden="true"></i>
+                <div>
+                  <h3>Talk to a planner</h3>
+                  <p>+61 3 9876 1234</p>
+                </div>
+              </div>
+              <div class="detail-card glass-card">
+                <i class="fa-regular fa-envelope detail-icon" aria-hidden="true"></i>
+                <div>
+                  <h3>Email us</h3>
+                  <p>hello@wanderlux.com.au</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <form class="appointment-form glass-card reveal-right" novalidate aria-label="Appointment request form">
+            <div class="form-section">
+              <label class="form-group" for="fullname">
+                <span class="form-label">Full Name</span>
+                <input type="text" id="fullname" name="fullname" required />
+              </label>
+              <label class="form-group" for="email">
+                <span class="form-label">Email Address</span>
+                <input type="email" id="email" name="email" required />
+              </label>
+              <label class="form-group" for="phone">
+                <span class="form-label">Phone Number</span>
+                <input type="tel" id="phone" name="phone" required />
+              </label>
+              <label class="form-group" for="travel-date">
+                <span class="form-label">Preferred Travel Date</span>
+                <input type="date" id="travel-date" name="travel-date" data-future required />
+              </label>
+            </div>
+            <div class="form-section">
+              <label class="form-group" for="service-interest">
+                <span class="form-label">Service Interest</span>
+                <select id="service-interest" name="service-interest" required>
+                  <option value="">Select service type</option>
+                  <option value="holiday">Holiday Package</option>
+                  <option value="guided">Guided Tour</option>
+                  <option value="flights">Flights</option>
+                  <option value="hotels">Hotels</option>
+                  <option value="honeymoon">Honeymoon</option>
+                  <option value="custom">Custom Planning</option>
+                </select>
+              </label>
+              <label class="form-group" for="travelers-count">
+                <span class="form-label">Number of Travellers</span>
+                <input type="number" id="travelers-count" name="travelers-count" min="1" value="2" required />
+              </label>
+            </div>
+            <label class="form-group" for="additional-notes">
+              <span class="form-label">Additional Notes</span>
+              <textarea id="additional-notes" name="additional-notes" rows="5" placeholder="Share your travel aspirations or questions..."></textarea>
+            </label>
+            <button type="submit" class="btn-primary" aria-label="Submit appointment request">Submit Request</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         APPOINTMENT BENEFITS
+         ============================================================ -->
+    <section class="appointment-benefits" aria-labelledby="benefits-heading">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <p class="section-eyebrow"><i class="fa-solid fa-heart-circle-check" aria-hidden="true"></i> Appointment Benefits</p>
+          <h2 id="benefits-heading" class="section-title">Why Walk Through Your Travel Plan With Us?</h2>
+          <p class="section-subtitle">Our consultations ensure your itinerary is expertly curated, fully personalised, and aligned with your travel style.</p>
+        </div>
+        <div class="benefits-grid reveal-up">
+          <article class="benefit-card glass-card">
+            <i class="fa-solid fa-user-tie benefit-icon" aria-hidden="true"></i>
+            <h3>One-on-One Expertise</h3>
+            <p>Work directly with a dedicated specialist who understands luxury travel and your unique preferences.</p>
+          </article>
+          <article class="benefit-card glass-card">
+            <i class="fa-solid fa-map-location benefit-icon" aria-hidden="true"></i>
+            <h3>Custom Itinerary Design</h3>
+            <p>Receive a plan tailored to your desired destinations, pace, and travel experience.</p>
+          </article>
+          <article class="benefit-card glass-card">
+            <i class="fa-solid fa-star benefit-icon" aria-hidden="true"></i>
+            <h3>Priority Inventory</h3>
+            <p>Gain access to premium room allocations, guided tour spaces, and flight options before they sell out.</p>
+          </article>
+          <article class="benefit-card glass-card">
+            <i class="fa-solid fa-shield-check benefit-icon" aria-hidden="true"></i>
+            <h3>Travel Confidence</h3>
+            <p>Get clear pricing, flexible options, and support from initial enquiry through to departure.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-main">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col footer-brand">
+            <a href="index.html" class="footer-logo" aria-label="WanderLux Home">
+              <i class="fa-solid fa-compass" aria-hidden="true"></i>
+              <span>WANDER<span class="logo-accent">LUX</span></span>
+            </a>
+            <p class="footer-tagline">Crafting extraordinary journeys for the discerning traveller since 2006. Your world-class adventure awaits.</p>
+            <div class="footer-socials" aria-label="WanderLux social media links">
+              <a href="#" class="social-link" aria-label="WanderLux on Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+              <a href="#" class="social-link" aria-label="WanderLux on Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+              <a href="#" class="social-link" aria-label="WanderLux on Twitter/X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+              <a href="#" class="social-link" aria-label="WanderLux on YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+              <a href="#" class="social-link" aria-label="WanderLux on LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+            </div>
+          </div>
+
+          <nav class="footer-col" aria-label="Quick links">
+            <h3 class="footer-col-title">Quick Links</h3>
+            <ul class="footer-links" role="list">
+              <li><a href="index.html" class="footer-link">Home</a></li>
+              <li><a href="services.html" class="footer-link">Our Services</a></li>
+              <li><a href="calculator.html" class="footer-link">Trip Calculator</a></li>
+              <li><a href="appointment.html" class="footer-link">Book Appointment</a></li>
+              <li><a href="about.html" class="footer-link">About Us</a></li>
+              <li><a href="contact.html" class="footer-link">Contact</a></li>
+            </ul>
+          </nav>
+
+          <nav class="footer-col" aria-label="Our services">
+            <h3 class="footer-col-title">Our Services</h3>
+            <ul class="footer-links" role="list">
+              <li><a href="services.html#holiday-packages" class="footer-link">Holiday Packages</a></li>
+              <li><a href="services.html#guided-tours" class="footer-link">Guided Tours</a></li>
+              <li><a href="services.html#flights" class="footer-link">Flights</a></li>
+              <li><a href="services.html#hotels" class="footer-link">Hotels</a></li>
+              <li><a href="services.html#honeymoon" class="footer-link">Honeymoon Packages</a></li>
+              <li><a href="services.html#custom" class="footer-link">Custom Planning</a></li>
+            </ul>
+          </nav>
+
+          <div class="footer-col">
+            <h3 class="footer-col-title">Get In Touch</h3>
+            <address class="footer-contact" aria-label="WanderLux contact information">
+              <div class="footer-contact-item">
+                <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                <span>Level 12, 1 Collins Street<br />Melbourne VIC 3000, Australia</span>
+              </div>
+              <div class="footer-contact-item">
+                <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                <a href="tel:+61398761234">+61 3 9876 1234</a>
+              </div>
+              <div class="footer-contact-item">
+                <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+                <a href="mailto:hello@wanderlux.com.au">hello@wanderlux.com.au</a>
+              </div>
+              <div class="footer-contact-item">
+                <i class="fa-regular fa-clock" aria-hidden="true"></i>
+                <span>Mon–Fri: 9am–6pm AEST<br />Sat: 10am–4pm AEST</span>
+              </div>
+            </address>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <div class="footer-bottom-inner">
+          <p class="footer-copy">&copy; 2025 WanderLux Travel Agency. All rights reserved. ABN 12 345 678 901</p>
+          <nav class="footer-legal" aria-label="Legal links">
+            <a href="#" class="footer-legal-link">Privacy Policy</a>
+            <span aria-hidden="true">·</span>
+            <a href="#" class="footer-legal-link">Terms &amp; Conditions</a>
+            <span aria-hidden="true">·</span>
+            <a href="#" class="footer-legal-link">Sitemap</a>
+          </nav>
+          <div class="footer-payments" aria-label="Accepted payment methods">
+            <i class="fa-brands fa-cc-visa" aria-label="Visa" title="Visa"></i>
+            <i class="fa-brands fa-cc-mastercard" aria-label="Mastercard" title="Mastercard"></i>
+            <i class="fa-brands fa-cc-amex" aria-label="American Express" title="American Express"></i>
+            <i class="fa-brands fa-cc-paypal" aria-label="PayPal" title="PayPal"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       SCRIPTS
+       ============================================================ -->
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/validation.js"></script>
+
+</body>
+</html>

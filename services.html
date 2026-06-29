@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Explore WanderLux services including luxury holiday packages, guided tours, flights, hotels, honeymoon escapes, domestic and international travel planning." />
+  <meta name="keywords" content="luxury travel services, holiday packages, guided tours, flights, hotels, honeymoon packages, domestic tours, international tours, custom travel planning" />
+  <meta name="author" content="WanderLux Travel Agency" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph Tags -->
+  <meta property="og:title" content="WanderLux Services — Luxury Travel Made Seamless" />
+  <meta property="og:description" content="Discover our premium holiday packages, guided experiences, flights, hotels, honeymoon getaways and custom travel planning." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.wanderlux.com.au/services.html" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200" />
+  <meta property="og:site_name" content="WanderLux Travel Agency" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="WanderLux Services — Luxury Travel Made Seamless" />
+  <meta name="twitter:description" content="Explore premium holiday packages, guided tours, flights, hotels and honeymoon escapes with WanderLux." />
+
+  <title>WanderLux Services — Premium Travel Experiences</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+
+<body>
+
+  <!-- ============================================================
+       LOADING SCREEN
+       ============================================================ -->
+  <div id="loading-screen" role="status" aria-label="Page loading">
+    <div class="loader-inner">
+      <div class="loader-logo">
+        <span class="loader-wander">WANDER</span><span class="loader-lux">LUX</span>
+      </div>
+      <div class="loader-bar-track" aria-hidden="true">
+        <div class="loader-bar"></div>
+      </div>
+      <p class="loader-tagline">Preparing your service overview…</p>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       BACK TO TOP BUTTON
+       ============================================================ -->
+  <button id="back-to-top" aria-label="Back to top" title="Back to top">
+    <i class="fa-solid fa-chevron-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- ============================================================
+       NAVIGATION
+       ============================================================ -->
+  <header id="navbar" role="banner">
+    <nav class="nav-container" aria-label="Main navigation">
+      <a href="index.html" class="nav-logo" aria-label="WanderLux Home">
+        <span class="logo-icon"><i class="fa-solid fa-compass" aria-hidden="true"></i></span>
+        <span class="logo-text">WANDER<span class="logo-accent">LUX</span></span>
+      </a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="services.html" class="nav-link active" aria-current="page">Services</a></li>
+        <li><a href="calculator.html" class="nav-link">Calculator</a></li>
+        <li><a href="appointment.html" class="nav-link">Appointment</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="appointment.html" class="btn-nav-cta" aria-label="Book your trip now">Book Now</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="ham-line"></span>
+          <span class="ham-line"></span>
+          <span class="ham-line"></span>
+        </button>
+      </div>
+    </nav>
+
+    <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobile navigation" aria-hidden="true">
+      <ul class="mobile-nav-links" role="list">
+        <li><a href="index.html" class="mobile-nav-link"><i class="fa-solid fa-house" aria-hidden="true"></i> Home</a></li>
+        <li><a href="services.html" class="mobile-nav-link" aria-current="page"><i class="fa-solid fa-globe" aria-hidden="true"></i> Services</a></li>
+        <li><a href="calculator.html" class="mobile-nav-link"><i class="fa-solid fa-calculator" aria-hidden="true"></i> Calculator</a></li>
+        <li><a href="appointment.html" class="mobile-nav-link"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i> Appointment</a></li>
+        <li><a href="about.html" class="mobile-nav-link"><i class="fa-solid fa-users" aria-hidden="true"></i> About</a></li>
+        <li><a href="contact.html" class="mobile-nav-link"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       MAIN CONTENT
+       ============================================================ -->
+  <main id="main-content">
+
+    <!-- ============================================================
+         HERO SECTION
+         ============================================================ -->
+    <section class="hero hero-page" aria-label="Services hero banner">
+      <div class="hero-slider single-slide" role="region" aria-label="Services hero image">
+        <div class="hero-slide active" role="img" aria-label="Luxury travel service experience">
+          <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=1920&q=80" alt="Luxury resort pool deck overlooking an ocean horizon" class="slide-bg" loading="eager" />
+        </div>
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-content reveal-up">
+        <p class="hero-eyebrow"><i class="fa-solid fa-suitcase-rolling" aria-hidden="true"></i> Comprehensive Travel Services</p>
+        <h1 class="hero-headline">Luxury Travel <em>Every Step of the Way</em></h1>
+        <p class="hero-subtext">From curated holiday packages and private guided tours to premium flights and bespoke honeymoon planning — WanderLux delivers seamless journeys designed for discerning travellers.</p>
+        <div class="hero-actions">
+          <a href="#service-categories" class="btn-primary" aria-label="Explore service categories">View Services</a>
+          <a href="calculator.html" class="btn-ghost" aria-label="Use trip cost calculator"><i class="fa-solid fa-calculator" aria-hidden="true"></i> Calculator</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SERVICE CATEGORY NAV
+         ============================================================ -->
+    <section class="service-nav" aria-label="Service category navigation">
+      <div class="container">
+        <div class="service-nav-grid reveal-up">
+          <a href="#holiday-packages" class="service-nav-link" aria-label="Go to holiday packages">Holiday Packages</a>
+          <a href="#guided-tours" class="service-nav-link" aria-label="Go to guided tours">Guided Tours</a>
+          <a href="#flights" class="service-nav-link" aria-label="Go to flights">Flights</a>
+          <a href="#hotels" class="service-nav-link" aria-label="Go to hotels">Hotels</a>
+          <a href="#honeymoon" class="service-nav-link" aria-label="Go to honeymoon packages">Honeymoon</a>
+          <a href="#custom" class="service-nav-link" aria-label="Go to custom planning">Custom Planning</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         INTRODUCTION
+         ============================================================ -->
+    <section class="section-intro" aria-labelledby="services-page-heading">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <p class="section-eyebrow"><i class="fa-solid fa-gem" aria-hidden="true"></i> Premium Service Portfolio</p>
+          <h2 id="services-page-heading" class="section-title">Your Journey, Expertly Curated</h2>
+          <p class="section-subtitle">Discover the full suite of WanderLux travel services, tailored to help you explore effortlessly, travel beautifully, and return with memories that last forever.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SERVICE DETAILS
+         ============================================================ -->
+    <section class="services-detail" id="service-categories" aria-labelledby="service-categories-heading">
+      <div class="container">
+
+        <div class="service-detail-card glass-card reveal-up" id="holiday-packages" aria-label="Holiday Packages service details">
+          <div class="service-detail-grid">
+            <div class="service-detail-image">
+              <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?w=900&q=80" alt="Group enjoying a luxury beach holiday with palm trees" loading="lazy" />
+            </div>
+            <div class="service-detail-content">
+              <span class="service-detail-tag">Holiday Packages</span>
+              <h3 class="service-detail-title">All-Inclusive Escapes</h3>
+              <p class="service-detail-text">Enjoy handpicked holiday packages that combine flights, accommodation, curated experiences, local transfers, and concierge service. Every itinerary is designed to offer premium comfort and unforgettable moments.</p>
+              <ul class="service-detail-list" role="list">
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Multi-destination itineraries</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Private arrival transfers</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Exclusive resort extras</li>
+              </ul>
+              <a href="appointment.html" class="btn-primary" aria-label="Book a holiday package consultation">Plan My Holiday</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-detail-card glass-card reveal-up" id="guided-tours" style="--delay: 0.1s" aria-label="Guided Tours service details">
+          <div class="service-detail-grid reverse-grid">
+            <div class="service-detail-image">
+              <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900&q=80" alt="Travel group walking with a guide in a scenic location" loading="lazy" />
+            </div>
+            <div class="service-detail-content">
+              <span class="service-detail-tag">Guided Tours</span>
+              <h3 class="service-detail-title">Expert-Led Journeys</h3>
+              <p class="service-detail-text">Choose from small-group guided tours and private expert-led adventures that immerse you in culture, cuisine, nature and heritage. We work with local guides to elevate every experience.</p>
+              <ul class="service-detail-list" role="list">
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Small groups capped for comfort</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Local insights and VIP access</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Bespoke activity add-ons</li>
+              </ul>
+              <a href="contact.html" class="btn-primary" aria-label="Contact WanderLux about guided tours">Contact a Guide</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-detail-card glass-card reveal-up" id="flights" style="--delay: 0.2s" aria-label="Flights service details">
+          <div class="service-detail-grid">
+            <div class="service-detail-image">
+              <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=900&q=80" alt="First class airplane cabin interior with luxurious seating" loading="lazy" />
+            </div>
+            <div class="service-detail-content">
+              <span class="service-detail-tag">Flights</span>
+              <h3 class="service-detail-title">Premium Flight Booking</h3>
+              <p class="service-detail-text">Secure the best flight routes and classes with access to first-class and premium economy inventory, flexible tickets, and expert fare monitoring. We coordinate flights for individual and group travel.</p>
+              <ul class="service-detail-list" role="list">
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Business and first class upgrades</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Multicity flight coordination</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Travel insurance partner options</li>
+              </ul>
+              <a href="appointment.html" class="btn-primary" aria-label="Schedule a flight booking consultation">Book My Flight</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-detail-card glass-card reveal-up" id="hotels" style="--delay: 0.3s" aria-label="Hotels service details">
+          <div class="service-detail-grid reverse-grid">
+            <div class="service-detail-image">
+              <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=900&q=80" alt="Luxury hotel suite with elegant interior and soft lighting" loading="lazy" />
+            </div>
+            <div class="service-detail-content">
+              <span class="service-detail-tag">Hotels</span>
+              <h3 class="service-detail-title">Exclusive Accommodation</h3>
+              <p class="service-detail-text">Experience luxury stays at boutique hideaways, beachfront resorts, and city centre hotels with preferred partner benefits, room upgrades, and late checkout when available.</p>
+              <ul class="service-detail-list" role="list">
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Curated property recommendations</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> VIP welcome amenities</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Seamless check-in coordination</li>
+              </ul>
+              <a href="contact.html" class="btn-primary" aria-label="Request hotel planning support">Arrange My Stay</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-detail-card glass-card reveal-up" id="honeymoon" style="--delay: 0.4s" aria-label="Honeymoon Packages service details">
+          <div class="service-detail-grid">
+            <div class="service-detail-image">
+              <img src="https://images.unsplash.com/photo-1517832207067-4db24a2ae47c?w=900&q=80" alt="Couple enjoying a romantic sunset dinner overlooking the ocean" loading="lazy" />
+            </div>
+            <div class="service-detail-content">
+              <span class="service-detail-tag">Honeymoon Packages</span>
+              <h3 class="service-detail-title">Romantic Escapes</h3>
+              <p class="service-detail-text">Celebrate love with tailor-made honeymoon packages featuring private dinners, couples spa treatments, luxury suites and romantic excursions in world-class destinations.</p>
+              <ul class="service-detail-list" role="list">
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Intimate resort upgrades</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Romantic surprise experiences</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Seamless travel coordination</li>
+              </ul>
+              <a href="appointment.html" class="btn-primary" aria-label="Plan your honeymoon journey">Plan My Honeymoon</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-detail-card glass-card reveal-up" id="domestic" style="--delay: 0.5s" aria-label="Domestic Tours service details">
+          <div class="service-detail-grid reverse-grid">
+            <div class="service-detail-image">
+              <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=900&q=80" alt="Australia outback landscape with luxury travel experience" loading="lazy" />
+            </div>
+            <div class="service-detail-content">
+              <span class="service-detail-tag">Domestic Tours</span>
+              <h3 class="service-detail-title">Australia’s Best Routes</h3>
+              <p class="service-detail-text">Discover the best of Australia with bespoke domestic tours across the Red Centre, Great Barrier Reef, Tasmania, and more. Each itinerary blends iconic sights and hidden local treasures.</p>
+              <ul class="service-detail-list" role="list">
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Scenic flights & drives</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Boutique accommodation</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Local cultural experiences</li>
+              </ul>
+              <a href="contact.html" class="btn-primary" aria-label="Discover domestic tours">Discover Domestic Tours</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-detail-card glass-card reveal-up" id="international" style="--delay: 0.6s" aria-label="International Tours service details">
+          <div class="service-detail-grid">
+            <div class="service-detail-image">
+              <img src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=900&q=80" alt="International travel experience with iconic city skyline" loading="lazy" />
+            </div>
+            <div class="service-detail-content">
+              <span class="service-detail-tag">International Tours</span>
+              <h3 class="service-detail-title">Global Small Group Tours</h3>
+              <p class="service-detail-text">Travel with confidence on international tours guided by experts. We offer well-paced journeys across Europe, Asia, Africa, and the Americas with exclusive departures and premium experiences.</p>
+              <ul class="service-detail-list" role="list">
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Curated itineraries worldwide</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Luxury transport & accommodations</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Local specialist guides</li>
+              </ul>
+              <a href="appointment.html" class="btn-primary" aria-label="Reserve an international tour consultation">Reserve My Tour</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-detail-card glass-card reveal-up" id="custom" style="--delay: 0.7s" aria-label="Custom Travel Planning service details">
+          <div class="service-detail-grid reverse-grid">
+            <div class="service-detail-image">
+              <img src="https://images.unsplash.com/photo-1497493292307-31c376b6e479?w=900&q=80" alt="Luxury bespoke travel planning meeting for a custom itinerary" loading="lazy" />
+            </div>
+            <div class="service-detail-content">
+              <span class="service-detail-tag">Custom Planning</span>
+              <h3 class="service-detail-title">Bespoke Travel Design</h3>
+              <p class="service-detail-text">Have a specific dream destination or travel experience in mind? Our planners create custom itineraries with detailed logistics, private access, and personalised touches from start to finish.</p>
+              <ul class="service-detail-list" role="list">
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Custom route planning</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Private event and dining bookings</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Dedicated travel concierge</li>
+              </ul>
+              <a href="appointment.html" class="btn-primary" aria-label="Schedule a custom planning consultation">Design My Trip</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SERVICE BENEFITS
+         ============================================================ -->
+    <section class="service-benefits" aria-labelledby="service-benefits-heading">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <p class="section-eyebrow"><i class="fa-solid fa-thumbs-up" aria-hidden="true"></i> Why Choose Our Services</p>
+          <h2 id="service-benefits-heading" class="section-title">Luxury Service, Local Expertise</h2>
+          <p class="section-subtitle">Every WanderLux service is supported by expert planning, trusted partnerships, and a commitment to making travel effortless and extraordinary.</p>
+        </div>
+        <div class="benefits-grid reveal-up">
+          <article class="benefit-card glass-card">
+            <i class="fa-solid fa-handshake-simple benefit-icon" aria-hidden="true"></i>
+            <h3>Trusted Global Network</h3>
+            <p>We collaborate with premium partners worldwide to deliver exceptional accommodations, guides, and in-country support.</p>
+          </article>
+          <article class="benefit-card glass-card">
+            <i class="fa-solid fa-clock benefit-icon" aria-hidden="true"></i>
+            <h3>Seamless Coordination</h3>
+            <p>Every detail is arranged in advance so your journey begins the moment you step out the door.</p>
+          </article>
+          <article class="benefit-card glass-card">
+            <i class="fa-solid fa-user-shield benefit-icon" aria-hidden="true"></i>
+            <h3>Personal Concierge</h3>
+            <p>Your dedicated travel specialist is available whenever you need support before, during, and after your trip.</p>
+          </article>
+          <article class="benefit-card glass-card">
+            <i class="fa-solid fa-calendar-check benefit-icon" aria-hidden="true"></i>
+            <h3>Flexible Booking</h3>
+            <p>We prioritise flexible dates, ticketing options, and cancellation protection so you can travel with confidence.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CALL TO ACTION
+         ============================================================ -->
+    <section class="service-cta" aria-labelledby="service-cta-heading">
+      <div class="container">
+        <div class="cta-card glass-card reveal-up">
+          <div>
+            <p class="section-eyebrow light"><i class="fa-solid fa-plane-departure" aria-hidden="true"></i> Ready to Begin?</p>
+            <h2 id="service-cta-heading" class="cta-title">Start Your WanderLux Experience Today</h2>
+            <p class="cta-text">Contact our travel planning team now and receive a personalised proposal for your next luxury escape.</p>
+          </div>
+          <div class="cta-actions">
+            <a href="appointment.html" class="btn-primary" aria-label="Book an appointment">Book Appointment</a>
+            <a href="contact.html" class="btn-ghost" aria-label="Contact WanderLux">Contact Us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-main">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col footer-brand">
+            <a href="index.html" class="footer-logo" aria-label="WanderLux Home">
+              <i class="fa-solid fa-compass" aria-hidden="true"></i>
+              <span>WANDER<span class="logo-accent">LUX</span></span>
+            </a>
+            <p class="footer-tagline">Crafting extraordinary journeys for the discerning traveller since 2006. Your world-class adventure awaits.</p>
+            <div class="footer-socials" aria-label="WanderLux social media links">
+              <a href="#" class="social-link" aria-label="WanderLux on Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+              <a href="#" class="social-link" aria-label="WanderLux on Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+              <a href="#" class="social-link" aria-label="WanderLux on Twitter/X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+              <a href="#" class="social-link" aria-label="WanderLux on YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+              <a href="#" class="social-link" aria-label="WanderLux on LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+            </div>
+          </div>
+
+          <nav class="footer-col" aria-label="Quick links">
+            <h3 class="footer-col-title">Quick Links</h3>
+            <ul class="footer-links" role="list">
+              <li><a href="index.html" class="footer-link">Home</a></li>
+              <li><a href="services.html" class="footer-link">Our Services</a></li>
+              <li><a href="calculator.html" class="footer-link">Trip Calculator</a></li>
+              <li><a href="appointment.html" class="footer-link">Book Appointment</a></li>
+              <li><a href="about.html" class="footer-link">About Us</a></li>
+              <li><a href="contact.html" class="footer-link">Contact</a></li>
+            </ul>
+          </nav>
+
+          <nav class="footer-col" aria-label="Our services">
+            <h3 class="footer-col-title">Our Services</h3>
+            <ul class="footer-links" role="list">
+              <li><a href="#holiday-packages" class="footer-link">Holiday Packages</a></li>
+              <li><a href="#guided-tours" class="footer-link">Guided Tours</a></li>
+              <li><a href="#flights" class="footer-link">Flights</a></li>
+              <li><a href="#hotels" class="footer-link">Hotels</a></li>
+              <li><a href="#honeymoon" class="footer-link">Honeymoon Packages</a></li>
+              <li><a href="#custom" class="footer-link">Custom Planning</a></li>
+            </ul>
+          </nav>
+
+          <div class="footer-col">
+            <h3 class="footer-col-title">Get In Touch</h3>
+            <address class="footer-contact" aria-label="WanderLux contact information">
+              <div class="footer-contact-item">
+                <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                <span>Level 12, 1 Collins Street<br />Melbourne VIC 3000, Australia</span>
+              </div>
+              <div class="footer-contact-item">
+                <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                <a href="tel:+61398761234">+61 3 9876 1234</a>
+              </div>
+              <div class="footer-contact-item">
+                <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+                <a href="mailto:hello@wanderlux.com.au">hello@wanderlux.com.au</a>
+              </div>
+              <div class="footer-contact-item">
+                <i class="fa-regular fa-clock" aria-hidden="true"></i>
+                <span>Mon–Fri: 9am–6pm AEST<br />Sat: 10am–4pm AEST</span>
+              </div>
+            </address>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <div class="footer-bottom-inner">
+          <p class="footer-copy">&copy; 2025 WanderLux Travel Agency. All rights reserved. ABN 12 345 678 901</p>
+          <nav class="footer-legal" aria-label="Legal links">
+            <a href="#" class="footer-legal-link">Privacy Policy</a>
+            <span aria-hidden="true">·</span>
+            <a href="#" class="footer-legal-link">Terms &amp; Conditions</a>
+            <span aria-hidden="true">·</span>
+            <a href="#" class="footer-legal-link">Sitemap</a>
+          </nav>
+          <div class="footer-payments" aria-label="Accepted payment methods">
+            <i class="fa-brands fa-cc-visa" aria-label="Visa" title="Visa"></i>
+            <i class="fa-brands fa-cc-mastercard" aria-label="Mastercard" title="Mastercard"></i>
+            <i class="fa-brands fa-cc-amex" aria-label="American Express" title="American Express"></i>
+            <i class="fa-brands fa-cc-paypal" aria-label="PayPal" title="PayPal"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       SCRIPTS
+       ============================================================ -->
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/validation.js"></script>
+
+</body>
+</html>

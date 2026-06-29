@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Calculate your trip cost instantly with the WanderLux interactive travel cost estimator. Adjust destination, duration, accommodation class, flights and more." />
+  <meta name="keywords" content="trip cost calculator, travel budget estimator, holiday cost calculator, travel planning, luxury travel costs" />
+  <meta name="author" content="WanderLux Travel Agency" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph Tags -->
+  <meta property="og:title" content="WanderLux Trip Cost Calculator" />
+  <meta property="og:description" content="Estimate the cost of your next luxury trip with WanderLux's interactive travel budget calculator." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.wanderlux.com.au/calculator.html" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1509475826633-fed577a2c71b?w=1200" />
+  <meta property="og:site_name" content="WanderLux Travel Agency" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="WanderLux Trip Cost Calculator" />
+  <meta name="twitter:description" content="Estimate the cost of your next luxury trip with WanderLux's interactive travel budget calculator." />
+
+  <title>WanderLux Trip Cost Calculator</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+
+<body>
+
+  <!-- ============================================================
+       LOADING SCREEN
+       ============================================================ -->
+  <div id="loading-screen" role="status" aria-label="Page loading">
+    <div class="loader-inner">
+      <div class="loader-logo">
+        <span class="loader-wander">WANDER</span><span class="loader-lux">LUX</span>
+      </div>
+      <div class="loader-bar-track" aria-hidden="true">
+        <div class="loader-bar"></div>
+      </div>
+      <p class="loader-tagline">Calculating your journey cost…</p>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       BACK TO TOP BUTTON
+       ============================================================ -->
+  <button id="back-to-top" aria-label="Back to top" title="Back to top">
+    <i class="fa-solid fa-chevron-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- ============================================================
+       NAVIGATION
+       ============================================================ -->
+  <header id="navbar" role="banner">
+    <nav class="nav-container" aria-label="Main navigation">
+      <a href="index.html" class="nav-logo" aria-label="WanderLux Home">
+        <span class="logo-icon"><i class="fa-solid fa-compass" aria-hidden="true"></i></span>
+        <span class="logo-text">WANDER<span class="logo-accent">LUX</span></span>
+      </a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="calculator.html" class="nav-link active" aria-current="page">Calculator</a></li>
+        <li><a href="appointment.html" class="nav-link">Appointment</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="appointment.html" class="btn-nav-cta" aria-label="Book your trip now">Book Now</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="ham-line"></span>
+          <span class="ham-line"></span>
+          <span class="ham-line"></span>
+        </button>
+      </div>
+    </nav>
+
+    <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobile navigation" aria-hidden="true">
+      <ul class="mobile-nav-links" role="list">
+        <li><a href="index.html" class="mobile-nav-link"><i class="fa-solid fa-house" aria-hidden="true"></i> Home</a></li>
+        <li><a href="services.html" class="mobile-nav-link"><i class="fa-solid fa-globe" aria-hidden="true"></i> Services</a></li>
+        <li><a href="calculator.html" class="mobile-nav-link" aria-current="page"><i class="fa-solid fa-calculator" aria-hidden="true"></i> Calculator</a></li>
+        <li><a href="appointment.html" class="mobile-nav-link"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i> Appointment</a></li>
+        <li><a href="about.html" class="mobile-nav-link"><i class="fa-solid fa-users" aria-hidden="true"></i> About</a></li>
+        <li><a href="contact.html" class="mobile-nav-link"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       MAIN CONTENT
+       ============================================================ -->
+  <main id="main-content">
+
+    <!-- ============================================================
+         HERO SECTION
+         ============================================================ -->
+    <section class="hero hero-page" aria-label="Trip cost calculator hero banner">
+      <div class="hero-slider single-slide" role="region" aria-label="Calculator hero image">
+        <div class="hero-slide active" role="img" aria-label="Luxury travel budget estimate imagery">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1920&q=80" alt="Couple reviewing travel plans in a luxury setting" class="slide-bg" loading="eager" />
+        </div>
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-content reveal-up">
+        <p class="hero-eyebrow"><i class="fa-solid fa-calculator" aria-hidden="true"></i> Instant Cost Estimate</p>
+        <h1 class="hero-headline">Plan Your Dream Trip With <em>Confidence</em></h1>
+        <p class="hero-subtext">Use the WanderLux Trip Cost Calculator to estimate your journey budget instantly. Adjust destination, duration, accommodation, flights and more.</p>
+        <div class="hero-actions">
+          <a href="#calculator-form" class="btn-primary" aria-label="Scroll to calculator form">Start Calculating</a>
+          <a href="services.html" class="btn-ghost" aria-label="View WanderLux services"><i class="fa-solid fa-globe" aria-hidden="true"></i> Our Services</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CALCULATOR INTRODUCTION
+         ============================================================ -->
+    <section class="calculator-intro" aria-labelledby="calculator-heading">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <p class="section-eyebrow"><i class="fa-solid fa-chart-line" aria-hidden="true"></i> Budget Planning</p>
+          <h2 id="calculator-heading" class="section-title">Estimate Your Trip Cost in Seconds</h2>
+          <p class="section-subtitle">Our interactive calculator combines destination, accommodation, flight class, excursions and passenger count so you can make smarter travel decisions.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CALCULATOR FORM
+         ============================================================ -->
+    <section class="calculator-panel" id="calculator-form" aria-labelledby="calculator-form-heading">
+      <div class="container">
+        <div class="calculator-grid">
+          <div class="calculator-info glass-card reveal-left" aria-label="Trip cost calculator information">
+            <span class="service-detail-tag">Trip Cost Calculator</span>
+            <h3 class="service-detail-title">Interactive Travel Budget Estimator</h3>
+            <p class="service-detail-text">Choose your destination, travel style, duration and add-ons to get an instant total. This transparent estimate helps you compare options and start planning with confidence.</p>
+            <div class="calculator-highlights" role="list">
+              <div class="highlight-item">
+                <i class="fa-solid fa-plane" aria-hidden="true"></i>
+                <div>
+                  <strong>Flight tiers</strong>
+                  <p>Economy, premium economy, business and first class pricing.</p>
+                </div>
+              </div>
+              <div class="highlight-item">
+                <i class="fa-solid fa-hotel" aria-hidden="true"></i>
+                <div>
+                  <strong>Hotel class</strong>
+                  <p>Comparison across three accommodation levels.</p>
+                </div>
+              </div>
+              <div class="highlight-item">
+                <i class="fa-solid fa-map-location-dot" aria-hidden="true"></i>
+                <div>
+                  <strong>Destination fees</strong>
+                  <p>Regional pricing for popular luxury locations.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="calculator-form glass-card reveal-right" novalidate aria-labelledby="calculator-form-heading">
+            <div class="form-section">
+              <h4>Trip Details</h4>
+              <div class="form-grid">
+                <label class="form-group">
+                  <span class="form-label" for="destination">Destination</span>
+                  <select id="destination" name="destination" required>
+                    <option value="">Choose destination</option>
+                    <option value="Santorini">Santorini, Greece</option>
+                    <option value="Maldives">Maldives</option>
+                    <option value="Kyoto">Kyoto, Japan</option>
+                    <option value="Amalfi">Amalfi Coast, Italy</option>
+                    <option value="Bali">Bali, Indonesia</option>
+                    <option value="Patagonia">Patagonia, South America</option>
+                  </select>
+                </label>
+                <label class="form-group">
+                  <span class="form-label" for="travelers">Travellers</span>
+                  <input type="number" id="travelers" name="travelers" min="1" value="2" required />
+                </label>
+                <label class="form-group">
+                  <span class="form-label" for="days">Days</span>
+                  <input type="number" id="days" name="days" min="1" value="7" required />
+                </label>
+                <label class="form-group">
+                  <span class="form-label" for="travel-style">Travel Style</span>
+                  <select id="travel-style" name="travel-style" required>
+                    <option value="">Select travel style</option>
+                    <option value="budget">Budget</option>
+                    <option value="standard">Standard</option>
+                    <option value="luxury">Luxury</option>
+                  </select>
+                </label>
+                <label class="form-group">
+                  <span class="form-label" for="hotel-class">Hotel Class</span>
+                  <select id="hotel-class" name="hotel-class" required>
+                    <option value="">Choose hotel class</option>
+                    <option value="3">3 Star</option>
+                    <option value="4">4 Star</option>
+                    <option value="5">5 Star</option>
+                  </select>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-section">
+              <h4>Flight Options</h4>
+              <div class="form-grid">
+                <label class="form-group">
+                  <span class="form-label" for="flight-class">Flight Class</span>
+                  <select id="flight-class" name="flight-class" required>
+                    <option value="">Select class</option>
+                    <option value="economy">Economy</option>
+                    <option value="premium">Premium Economy</option>
+                    <option value="business">Business</option>
+                    <option value="first">First Class</option>
+                  </select>
+                </label>
+                <label class="form-group">
+                  <span class="form-label" for="transfers">Airport Transfers</span>
+                  <select id="transfers" name="transfers" required>
+                    <option value="yes">Included</option>
+                    <option value="no">Not included</option>
+                  </select>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-section">
+              <h4>Additional Add-ons</h4>
+              <div class="addons-grid">
+                <label class="addon-item">
+                  <input type="checkbox" id="private-tour" name="addon" value="privateTour" />
+                  <span class="addon-label">Private Guided Tour</span>
+                  <span class="addon-value">$850</span>
+                </label>
+                <label class="addon-item">
+                  <input type="checkbox" id="spa-package" name="addon" value="spaPackage" />
+                  <span class="addon-label">Spa & Wellness Package</span>
+                  <span class="addon-value">$620</span>
+                </label>
+                <label class="addon-item">
+                  <input type="checkbox" id="dining-experience" name="addon" value="diningExperience" />
+                  <span class="addon-label">Gourmet Dining Experience</span>
+                  <span class="addon-value">$420</span>
+                </label>
+                <label class="addon-item">
+                  <input type="checkbox" id="travel-insurance" name="addon" value="travelInsurance" />
+                  <span class="addon-label">Travel Insurance</span>
+                  <span class="addon-value">$180</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="result-panel" aria-live="polite" aria-atomic="true">
+              <div class="result-row">
+                <span>Estimate Total</span>
+                <strong id="estimate-total">$0</strong>
+              </div>
+              <p id="estimate-summary" class="result-summary">Complete the form and click Calculate Cost to see your trip estimate.</p>
+              <p id="estimate-note" class="result-note">This estimate includes destination pricing and travel components. Final pricing is confirmed when you book with a WanderLux specialist.</p>
+            </div>
+
+            <div class="form-actions">
+              <button type="button" id="calculate-btn" class="btn-primary" aria-label="Calculate my trip cost">Calculate Cost</button>
+              <button type="button" id="reset-btn" class="btn-outline" aria-label="Reset calculator fields">Reset</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CALCULATOR TIPS
+         ============================================================ -->
+    <section class="calculator-tips" aria-labelledby="calculator-tips-heading">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <p class="section-eyebrow"><i class="fa-solid fa-lightbulb" aria-hidden="true"></i> Travel Planning Tips</p>
+          <h2 id="calculator-tips-heading" class="section-title">Make the Most of Your Budget</h2>
+          <p class="section-subtitle">These protips help you optimise your next luxury escape while staying within your preferred budget.</p>
+        </div>
+        <div class="tips-grid reveal-up">
+          <article class="tip-card glass-card">
+            <i class="fa-solid fa-calendar-days tip-icon" aria-hidden="true"></i>
+            <h3>Flexible Dates</h3>
+            <p>Adjust your travel dates to capture lower airfare and hotel rates without compromising your destination.</p>
+          </article>
+          <article class="tip-card glass-card">
+            <i class="fa-solid fa-suitcase-rolling tip-icon" aria-hidden="true"></i>
+            <h3>Group Savings</h3>
+            <p>Traveling with family or friends can unlock group rates on tours, transfers, and accommodation.</p>
+          </article>
+          <article class="tip-card glass-card">
+            <i class="fa-solid fa-piggy-bank tip-icon" aria-hidden="true"></i>
+            <h3>Plan Early</h3>
+            <p>Secure the best inventory and enjoy early-booking bonuses for premium rooms and flights.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-main">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col footer-brand">
+            <a href="index.html" class="footer-logo" aria-label="WanderLux Home">
+              <i class="fa-solid fa-compass" aria-hidden="true"></i>
+              <span>WANDER<span class="logo-accent">LUX</span></span>
+            </a>
+            <p class="footer-tagline">Crafting extraordinary journeys for the discerning traveller since 2006. Your world-class adventure awaits.</p>
+            <div class="footer-socials" aria-label="WanderLux social media links">
+              <a href="#" class="social-link" aria-label="WanderLux on Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+              <a href="#" class="social-link" aria-label="WanderLux on Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+              <a href="#" class="social-link" aria-label="WanderLux on Twitter/X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+              <a href="#" class="social-link" aria-label="WanderLux on YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+              <a href="#" class="social-link" aria-label="WanderLux on LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+            </div>
+          </div>
+
+          <nav class="footer-col" aria-label="Quick links">
+            <h3 class="footer-col-title">Quick Links</h3>
+            <ul class="footer-links" role="list">
+              <li><a href="index.html" class="footer-link">Home</a></li>
+              <li><a href="services.html" class="footer-link">Our Services</a></li>
+              <li><a href="calculator.html" class="footer-link">Trip Calculator</a></li>
+              <li><a href="appointment.html" class="footer-link">Book Appointment</a></li>
+              <li><a href="about.html" class="footer-link">About Us</a></li>
+              <li><a href="contact.html" class="footer-link">Contact</a></li>
+            </ul>
+          </nav>
+
+          <nav class="footer-col" aria-label="Our services">
+            <h3 class="footer-col-title">Our Services</h3>
+            <ul class="footer-links" role="list">
+              <li><a href="services.html#holiday-packages" class="footer-link">Holiday Packages</a></li>
+              <li><a href="services.html#guided-tours" class="footer-link">Guided Tours</a></li>
+              <li><a href="services.html#flights" class="footer-link">Flights</a></li>
+              <li><a href="services.html#hotels" class="footer-link">Hotels</a></li>
+              <li><a href="services.html#honeymoon" class="footer-link">Honeymoon Packages</a></li>
+              <li><a href="services.html#custom" class="footer-link">Custom Planning</a></li>
+            </ul>
+          </nav>
+
+          <div class="footer-col">
+            <h3 class="footer-col-title">Get In Touch</h3>
+            <address class="footer-contact" aria-label="WanderLux contact information">
+              <div class="footer-contact-item">
+                <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                <span>Level 12, 1 Collins Street<br />Melbourne VIC 3000, Australia</span>
+              </div>
+              <div class="footer-contact-item">
+                <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                <a href="tel:+61398761234">+61 3 9876 1234</a>
+              </div>
+              <div class="footer-contact-item">
+                <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+                <a href="mailto:hello@wanderlux.com.au">hello@wanderlux.com.au</a>
+              </div>
+              <div class="footer-contact-item">
+                <i class="fa-regular fa-clock" aria-hidden="true"></i>
+                <span>Mon–Fri: 9am–6pm AEST<br />Sat: 10am–4pm AEST</span>
+              </div>
+            </address>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <div class="footer-bottom-inner">
+          <p class="footer-copy">&copy; 2025 WanderLux Travel Agency. All rights reserved. ABN 12 345 678 901</p>
+          <nav class="footer-legal" aria-label="Legal links">
+            <a href="#" class="footer-legal-link">Privacy Policy</a>
+            <span aria-hidden="true">·</span>
+            <a href="#" class="footer-legal-link">Terms &amp; Conditions</a>
+            <span aria-hidden="true">·</span>
+            <a href="#" class="footer-legal-link">Sitemap</a>
+          </nav>
+          <div class="footer-payments" aria-label="Accepted payment methods">
+            <i class="fa-brands fa-cc-visa" aria-label="Visa" title="Visa"></i>
+            <i class="fa-brands fa-cc-mastercard" aria-label="Mastercard" title="Mastercard"></i>
+            <i class="fa-brands fa-cc-amex" aria-label="American Express" title="American Express"></i>
+            <i class="fa-brands fa-cc-paypal" aria-label="PayPal" title="PayPal"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       SCRIPTS
+       ============================================================ -->
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/validation.js"></script>
+  <script src="js/calculator.js"></script>
+
+</body>
+</html>

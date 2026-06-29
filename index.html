@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="WanderLux Travel Agency — Discover luxury holiday packages, guided tours, honeymoon escapes, and custom travel planning. Your world-class journey starts here." />
+  <meta name="keywords" content="travel agency, luxury travel, holiday packages, guided tours, honeymoon packages, flights, hotels, international tours, domestic tours, Australia travel" />
+  <meta name="author" content="WanderLux Travel Agency" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph Tags -->
+  <meta property="og:title" content="WanderLux — Luxury Travel, Reimagined" />
+  <meta property="og:description" content="Premium holiday packages, guided tours, honeymoon escapes, and bespoke travel planning for the discerning traveller." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.wanderlux.com.au" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1200" />
+  <meta property="og:site_name" content="WanderLux Travel Agency" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="WanderLux — Luxury Travel, Reimagined" />
+  <meta name="twitter:description" content="Premium holiday packages, guided tours and bespoke travel planning." />
+
+  <title>WanderLux — Luxury Travel, Reimagined</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+
+<body>
+
+  <!-- ============================================================
+       LOADING SCREEN
+       ============================================================ -->
+  <div id="loading-screen" role="status" aria-label="Page loading">
+    <div class="loader-inner">
+      <div class="loader-logo">
+        <span class="loader-wander">WANDER</span><span class="loader-lux">LUX</span>
+      </div>
+      <div class="loader-bar-track" aria-hidden="true">
+        <div class="loader-bar"></div>
+      </div>
+      <p class="loader-tagline">Crafting your perfect journey…</p>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       BACK TO TOP BUTTON
+       ============================================================ -->
+  <button id="back-to-top" aria-label="Back to top" title="Back to top">
+    <i class="fa-solid fa-chevron-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- ============================================================
+       NAVIGATION
+       ============================================================ -->
+  <header id="navbar" role="banner">
+    <nav class="nav-container" aria-label="Main navigation">
+
+      <!-- Logo -->
+      <a href="index.html" class="nav-logo" aria-label="WanderLux Home">
+        <span class="logo-icon"><i class="fa-solid fa-compass" aria-hidden="true"></i></span>
+        <span class="logo-text">WANDER<span class="logo-accent">LUX</span></span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <ul class="nav-links" role="list">
+        <li><a href="index.html" class="nav-link active" aria-current="page">Home</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="calculator.html" class="nav-link">Calculator</a></li>
+        <li><a href="appointment.html" class="nav-link">Appointment</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- CTA + Hamburger -->
+      <div class="nav-actions">
+        <a href="appointment.html" class="btn-nav-cta" aria-label="Book your trip now">Book Now</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="ham-line"></span>
+          <span class="ham-line"></span>
+          <span class="ham-line"></span>
+        </button>
+      </div>
+
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobile navigation" aria-hidden="true">
+      <ul class="mobile-nav-links" role="list">
+        <li><a href="index.html" class="mobile-nav-link" aria-current="page"><i class="fa-solid fa-house" aria-hidden="true"></i> Home</a></li>
+        <li><a href="services.html" class="mobile-nav-link"><i class="fa-solid fa-globe" aria-hidden="true"></i> Services</a></li>
+        <li><a href="calculator.html" class="mobile-nav-link"><i class="fa-solid fa-calculator" aria-hidden="true"></i> Calculator</a></li>
+        <li><a href="appointment.html" class="mobile-nav-link"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i> Appointment</a></li>
+        <li><a href="about.html" class="mobile-nav-link"><i class="fa-solid fa-users" aria-hidden="true"></i> About</a></li>
+        <li><a href="contact.html" class="mobile-nav-link"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       MAIN CONTENT
+       ============================================================ -->
+  <main id="main-content">
+
+    <!-- ============================================================
+         HERO SECTION — Full-screen image slider with overlay
+         ============================================================ -->
+    <section class="hero" id="hero" aria-label="Hero banner">
+
+      <!-- Slide Track -->
+      <div class="hero-slider" id="hero-slider" role="region" aria-label="Destination image slideshow" aria-live="polite">
+
+        <div class="hero-slide active" role="img" aria-label="Santorini, Greece">
+          <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?w=1920&q=80" alt="Iconic white-domed buildings overlooking the blue Aegean Sea in Santorini, Greece" class="slide-bg" loading="eager" />
+        </div>
+
+        <div class="hero-slide" role="img" aria-label="Maldives overwater bungalows">
+          <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=1920&q=80" alt="Luxury overwater bungalows surrounded by turquoise lagoon in the Maldives" class="slide-bg" loading="lazy" />
+        </div>
+
+        <div class="hero-slide" role="img" aria-label="Kyoto, Japan cherry blossoms">
+          <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=1920&q=80" alt="Cherry blossom trees lining a historic path in Kyoto, Japan" class="slide-bg" loading="lazy" />
+        </div>
+
+        <div class="hero-slide" role="img" aria-label="Amalfi Coast, Italy">
+          <img src="https://images.unsplash.com/photo-1555881400-74d7acaacd8b?w=1920&q=80" alt="Colourful cliffside villages cascading down to the Mediterranean Sea along Italy's Amalfi Coast" class="slide-bg" loading="lazy" />
+        </div>
+
+        <div class="hero-slide" role="img" aria-label="Bali rice terraces">
+          <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=1920&q=80" alt="Lush emerald rice terraces carved into hillsides in Bali, Indonesia" class="slide-bg" loading="lazy" />
+        </div>
+
+      </div>
+
+      <!-- Gradient Overlay -->
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <!-- Hero Content -->
+      <div class="hero-content reveal-up">
+        <p class="hero-eyebrow"><i class="fa-solid fa-star" aria-hidden="true"></i> Award-Winning Travel Experiences</p>
+        <h1 class="hero-headline">
+          The World Is <br />
+          <em>Waiting For You</em>
+        </h1>
+        <p class="hero-subtext">
+          Bespoke holidays, guided tours, and luxury escapes crafted for the modern traveller. From hidden Mediterranean coves to ancient Asian temples — let WanderLux take you there.
+        </p>
+        <div class="hero-actions">
+          <a href="services.html" class="btn-primary" aria-label="Explore our travel services">Explore Packages</a>
+          <a href="calculator.html" class="btn-ghost" aria-label="Calculate your trip cost">
+            <i class="fa-solid fa-calculator" aria-hidden="true"></i> Trip Calculator
+          </a>
+        </div>
+
+        <!-- Search Bar -->
+        <div class="hero-search" role="search" aria-label="Quick destination search">
+          <div class="search-field">
+            <label for="search-destination" class="sr-only">Destination</label>
+            <i class="fa-solid fa-map-marker-alt search-icon" aria-hidden="true"></i>
+            <input type="text" id="search-destination" placeholder="Where to?" aria-label="Enter destination" />
+          </div>
+          <div class="search-field">
+            <label for="search-date" class="sr-only">Travel date</label>
+            <i class="fa-regular fa-calendar search-icon" aria-hidden="true"></i>
+            <input type="date" id="search-date" aria-label="Select travel date" />
+          </div>
+          <div class="search-field">
+            <label for="search-guests" class="sr-only">Number of travellers</label>
+            <i class="fa-solid fa-users search-icon" aria-hidden="true"></i>
+            <select id="search-guests" aria-label="Select number of travellers">
+              <option value="">Travellers</option>
+              <option value="1">1 Traveller</option>
+              <option value="2">2 Travellers</option>
+              <option value="3">3 Travellers</option>
+              <option value="4">4+ Travellers</option>
+            </select>
+          </div>
+          <a href="services.html" class="btn-search" aria-label="Search available packages">
+            <i class="fa-solid fa-search" aria-hidden="true"></i> Search
+          </a>
+        </div>
+      </div>
+
+      <!-- Slider Controls -->
+      <div class="slider-controls" aria-label="Slideshow controls">
+        <button class="slider-btn prev" id="slider-prev" aria-label="Previous slide">
+          <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+        </button>
+        <div class="slider-dots" id="slider-dots" role="tablist" aria-label="Slide indicators"></div>
+        <button class="slider-btn next" id="slider-next" aria-label="Next slide">
+          <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <!-- Scroll Indicator -->
+      <div class="scroll-indicator" aria-hidden="true">
+        <div class="scroll-line"></div>
+        <span>Scroll</span>
+      </div>
+
+    </section>
+
+    <!-- ============================================================
+         TRAVEL STATISTICS COUNTER SECTION
+         ============================================================ -->
+    <section class="stats-section" aria-label="WanderLux travel statistics">
+      <div class="container">
+        <div class="stats-grid">
+
+          <div class="stat-card reveal-up">
+            <i class="fa-solid fa-earth-asia stat-icon" aria-hidden="true"></i>
+            <div class="stat-number" data-target="120" aria-label="120 destinations">0</div>
+            <div class="stat-suffix">+</div>
+            <p class="stat-label">Destinations Worldwide</p>
+          </div>
+
+          <div class="stat-card reveal-up" style="--delay: 0.1s">
+            <i class="fa-solid fa-users stat-icon" aria-hidden="true"></i>
+            <div class="stat-number" data-target="48000" aria-label="48,000 happy travellers">0</div>
+            <div class="stat-suffix">+</div>
+            <p class="stat-label">Happy Travellers</p>
+          </div>
+
+          <div class="stat-card reveal-up" style="--delay: 0.2s">
+            <i class="fa-solid fa-award stat-icon" aria-hidden="true"></i>
+            <div class="stat-number" data-target="18" aria-label="18 years of experience">0</div>
+            <div class="stat-suffix">yrs</div>
+            <p class="stat-label">Years of Excellence</p>
+          </div>
+
+          <div class="stat-card reveal-up" style="--delay: 0.3s">
+            <i class="fa-solid fa-star stat-icon" aria-hidden="true"></i>
+            <div class="stat-number" data-target="97" aria-label="97% satisfaction rate">0</div>
+            <div class="stat-suffix">%</div>
+            <p class="stat-label">Satisfaction Rate</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         FEATURED DESTINATIONS
+         ============================================================ -->
+    <section class="destinations-section" id="destinations" aria-labelledby="dest-heading">
+      <div class="container">
+
+        <div class="section-header reveal-up">
+          <p class="section-eyebrow"><i class="fa-solid fa-compass" aria-hidden="true"></i> Top Picks</p>
+          <h2 id="dest-heading" class="section-title">Featured Destinations</h2>
+          <p class="section-subtitle">Handpicked escapes chosen by our expert travel curators for their beauty, culture, and unforgettable experiences.</p>
+        </div>
+
+        <div class="destinations-grid">
+
+          <!-- Card 1 -->
+          <article class="dest-card reveal-up" aria-label="Santorini, Greece destination card">
+            <div class="dest-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=800&q=80" alt="Blue-domed churches and whitewashed buildings in Santorini at sunset" class="dest-card-img" loading="lazy" />
+              <div class="dest-card-badge">Most Popular</div>
+            </div>
+            <div class="dest-card-body">
+              <div class="dest-card-location">
+                <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                <span>Santorini, Greece</span>
+              </div>
+              <h3 class="dest-card-title">Aegean Dreams</h3>
+              <p class="dest-card-desc">Volcanic cliffs, candlelit dinners, and sunsets that belong in a painting. The ultimate Mediterranean escape.</p>
+              <div class="dest-card-meta">
+                <span class="dest-meta-item"><i class="fa-regular fa-clock" aria-hidden="true"></i> 7 nights</span>
+                <span class="dest-meta-item"><i class="fa-solid fa-star" aria-hidden="true"></i> 4.9</span>
+              </div>
+              <div class="dest-card-footer">
+                <div class="dest-price">
+                  <span class="price-from">From</span>
+                  <span class="price-amount">$3,490</span>
+                  <span class="price-per">/ person</span>
+                </div>
+                <a href="services.html" class="btn-card" aria-label="View Santorini packages">View Package</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="dest-card dest-card--large reveal-up" style="--delay: 0.1s" aria-label="Maldives destination card">
+            <div class="dest-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1506929562872-bb421503ef21?w=800&q=80" alt="Aerial view of a private Maldives overwater villa surrounded by crystal clear water" class="dest-card-img" loading="lazy" />
+              <div class="dest-card-badge dest-card-badge--gold">Luxury Pick</div>
+            </div>
+            <div class="dest-card-body">
+              <div class="dest-card-location">
+                <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                <span>North Malé Atoll, Maldives</span>
+              </div>
+              <h3 class="dest-card-title">Maldives Overwater Escape</h3>
+              <p class="dest-card-desc">Private overwater villas, bioluminescent bays, and world-class marine life. Pure barefoot luxury at the edge of the Indian Ocean.</p>
+              <div class="dest-card-meta">
+                <span class="dest-meta-item"><i class="fa-regular fa-clock" aria-hidden="true"></i> 10 nights</span>
+                <span class="dest-meta-item"><i class="fa-solid fa-star" aria-hidden="true"></i> 5.0</span>
+              </div>
+              <div class="dest-card-footer">
+                <div class="dest-price">
+                  <span class="price-from">From</span>
+                  <span class="price-amount">$6,890</span>
+                  <span class="price-per">/ person</span>
+                </div>
+                <a href="services.html" class="btn-card" aria-label="View Maldives packages">View Package</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="dest-card reveal-up" style="--delay: 0.2s" aria-label="Kyoto, Japan destination card">
+            <div class="dest-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=800&q=80" alt="Traditional torii gates in a Kyoto forest at dawn" class="dest-card-img" loading="lazy" />
+              <div class="dest-card-badge dest-card-badge--teal">Cultural</div>
+            </div>
+            <div class="dest-card-body">
+              <div class="dest-card-location">
+                <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                <span>Kyoto, Japan</span>
+              </div>
+              <h3 class="dest-card-title">Ancient Japan Journey</h3>
+              <p class="dest-card-desc">Tea ceremonies, thousand-gate shrines, and seasonal gardens. Discover the soul of Japan through its living traditions.</p>
+              <div class="dest-card-meta">
+                <span class="dest-meta-item"><i class="fa-regular fa-clock" aria-hidden="true"></i> 9 nights</span>
+                <span class="dest-meta-item"><i class="fa-solid fa-star" aria-hidden="true"></i> 4.8</span>
+              </div>
+              <div class="dest-card-footer">
+                <div class="dest-price">
+                  <span class="price-from">From</span>
+                  <span class="price-amount">$4,290</span>
+                  <span class="price-per">/ person</span>
+                </div>
+                <a href="services.html" class="btn-card" aria-label="View Kyoto packages">View Package</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="dest-card reveal-up" style="--delay: 0.3s" aria-label="Amalfi Coast destination card">
+            <div class="dest-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1612698093158-e07ac200d44e?w=800&q=80" alt="Positano village with colourful buildings cascading to the sea on the Amalfi Coast" class="dest-card-img" loading="lazy" />
+            </div>
+            <div class="dest-card-body">
+              <div class="dest-card-location">
+                <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                <span>Amalfi Coast, Italy</span>
+              </div>
+              <h3 class="dest-card-title">Dolce Vita on the Coast</h3>
+              <p class="dest-card-desc">Pastel-hued villages, limoncello tastings, and cliffside roads above the turquoise Tyrrhenian Sea.</p>
+              <div class="dest-card-meta">
+                <span class="dest-meta-item"><i class="fa-regular fa-clock" aria-hidden="true"></i> 8 nights</span>
+                <span class="dest-meta-item"><i class="fa-solid fa-star" aria-hidden="true"></i> 4.8</span>
+              </div>
+              <div class="dest-card-footer">
+                <div class="dest-price">
+                  <span class="price-from">From</span>
+                  <span class="price-amount">$3,990</span>
+                  <span class="price-per">/ person</span>
+                </div>
+                <a href="services.html" class="btn-card" aria-label="View Amalfi Coast packages">View Package</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="dest-card reveal-up" style="--delay: 0.4s" aria-label="Bali, Indonesia destination card">
+            <div class="dest-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?w=800&q=80" alt="A Balinese Hindu temple perched on a cliff above crashing waves" class="dest-card-img" loading="lazy" />
+              <div class="dest-card-badge">Best Value</div>
+            </div>
+            <div class="dest-card-body">
+              <div class="dest-card-location">
+                <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                <span>Bali, Indonesia</span>
+              </div>
+              <h3 class="dest-card-title">Bali Spiritual Retreat</h3>
+              <p class="dest-card-desc">Jungle temple trails, volcanic sunrise hikes, and riverside rice paddies. Bali feeds the soul on a generous budget.</p>
+              <div class="dest-card-meta">
+                <span class="dest-meta-item"><i class="fa-regular fa-clock" aria-hidden="true"></i> 10 nights</span>
+                <span class="dest-meta-item"><i class="fa-solid fa-star" aria-hidden="true"></i> 4.7</span>
+              </div>
+              <div class="dest-card-footer">
+                <div class="dest-price">
+                  <span class="price-from">From</span>
+                  <span class="price-amount">$2,190</span>
+                  <span class="price-per">/ person</span>
+                </div>
+                <a href="services.html" class="btn-card" aria-label="View Bali packages">View Package</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="dest-card reveal-up" style="--delay: 0.5s" aria-label="Patagonia, South America destination card">
+            <div class="dest-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=800&q=80" alt="Snow-capped granite towers of Torres del Paine rising above turquoise lakes in Patagonia" class="dest-card-img" loading="lazy" />
+              <div class="dest-card-badge dest-card-badge--teal">Adventure</div>
+            </div>
+            <div class="dest-card-body">
+              <div class="dest-card-location">
+                <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                <span>Patagonia, South America</span>
+              </div>
+              <h3 class="dest-card-title">End of the World Trek</h3>
+              <p class="dest-card-desc">Glaciers, guanacos, and granite spires rising from the southern steppe. Adventure travel at its most raw and magnificent.</p>
+              <div class="dest-card-meta">
+                <span class="dest-meta-item"><i class="fa-regular fa-clock" aria-hidden="true"></i> 14 nights</span>
+                <span class="dest-meta-item"><i class="fa-solid fa-star" aria-hidden="true"></i> 4.9</span>
+              </div>
+              <div class="dest-card-footer">
+                <div class="dest-price">
+                  <span class="price-from">From</span>
+                  <span class="price-amount">$5,490</span>
+                  <span class="price-per">/ person</span>
+                </div>
+                <a href="services.html" class="btn-card" aria-label="View Patagonia packages">View Package</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="section-cta reveal-up">
+          <a href="services.html" class="btn-primary btn-large" aria-label="View all destinations and packages">View All Destinations <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SERVICES OVERVIEW
+         ============================================================ -->
+    <section class="services-overview" id="services-overview" aria-labelledby="services-heading">
+      <div class="services-bg-overlay" aria-hidden="true"></div>
+      <div class="container">
+
+        <div class="section-header reveal-up">
+          <p class="section-eyebrow light"><i class="fa-solid fa-suitcase" aria-hidden="true"></i> What We Offer</p>
+          <h2 id="services-heading" class="section-title light">Everything Your Journey Needs</h2>
+          <p class="section-subtitle light">From flights to honeymoon suites — we handle every detail so you can focus on the moments that matter.</p>
+        </div>
+
+        <div class="services-grid">
+
+          <a href="services.html#holiday-packages" class="service-card reveal-up glass-card" aria-label="Holiday Packages service">
+            <div class="service-icon-wrap">
+              <i class="fa-solid fa-umbrella-beach" aria-hidden="true"></i>
+            </div>
+            <h3 class="service-card-title">Holiday Packages</h3>
+            <p class="service-card-desc">All-inclusive bundles combining flights, accommodation, tours, and transfers — curated for every budget.</p>
+            <span class="service-card-link">Explore <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+          </a>
+
+          <a href="services.html#guided-tours" class="service-card reveal-up glass-card" style="--delay: 0.05s" aria-label="Guided Tours service">
+            <div class="service-icon-wrap">
+              <i class="fa-solid fa-map" aria-hidden="true"></i>
+            </div>
+            <h3 class="service-card-title">Guided Tours</h3>
+            <p class="service-card-desc">Expert local guides leading small groups through the world's most iconic and hidden destinations.</p>
+            <span class="service-card-link">Explore <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+          </a>
+
+          <a href="services.html#flights" class="service-card reveal-up glass-card" style="--delay: 0.1s" aria-label="Flights service">
+            <div class="service-icon-wrap">
+              <i class="fa-solid fa-plane-departure" aria-hidden="true"></i>
+            </div>
+            <h3 class="service-card-title">Flights</h3>
+            <p class="service-card-desc">Best-fare international and domestic flights — economy, business, and first class — with flexible booking.</p>
+            <span class="service-card-link">Explore <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+          </a>
+
+          <a href="services.html#hotels" class="service-card reveal-up glass-card" style="--delay: 0.15s" aria-label="Hotels service">
+            <div class="service-icon-wrap">
+              <i class="fa-solid fa-hotel" aria-hidden="true"></i>
+            </div>
+            <h3 class="service-card-title">Hotels</h3>
+            <p class="service-card-desc">From boutique hideaways to five-star resorts — we secure the finest rooms at the best available rates.</p>
+            <span class="service-card-link">Explore <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+          </a>
+
+          <a href="services.html#honeymoon" class="service-card reveal-up glass-card" style="--delay: 0.2s" aria-label="Honeymoon Packages service">
+            <div class="service-icon-wrap">
+              <i class="fa-solid fa-heart" aria-hidden="true"></i>
+            </div>
+            <h3 class="service-card-title">Honeymoon Packages</h3>
+            <p class="service-card-desc">Romantic escapes to paradise — private villas, sunset dinners, and experiences crafted just for two.</p>
+            <span class="service-card-link">Explore <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+          </a>
+
+          <a href="services.html#domestic" class="service-card reveal-up glass-card" style="--delay: 0.25s" aria-label="Domestic Tours service">
+            <div class="service-icon-wrap">
+              <i class="fa-solid fa-mountain-sun" aria-hidden="true"></i>
+            </div>
+            <h3 class="service-card-title">Domestic Tours</h3>
+            <p class="service-card-desc">Discover Australia's breathtaking backyard — from the Kimberley to the Great Barrier Reef and beyond.</p>
+            <span class="service-card-link">Explore <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+          </a>
+
+          <a href="services.html#international" class="service-card reveal-up glass-card" style="--delay: 0.3s" aria-label="International Tours service">
+            <div class="service-icon-wrap">
+              <i class="fa-solid fa-earth-americas" aria-hidden="true"></i>
+            </div>
+            <h3 class="service-card-title">International Tours</h3>
+            <p class="service-card-desc">Carefully paced group journeys across Europe, Asia, the Americas, and Africa led by experienced travel guides.</p>
+            <span class="service-card-link">Explore <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+          </a>
+
+          <a href="services.html#custom" class="service-card reveal-up glass-card" style="--delay: 0.35s" aria-label="Custom Travel Planning service">
+            <div class="service-icon-wrap">
+              <i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>
+            </div>
+            <h3 class="service-card-title">Custom Planning</h3>
+            <p class="service-card-desc">Tell us your dream. We'll build it — day by day, detail by detail — a journey made entirely for you.</p>
+            <span class="service-card-link">Explore <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+          </a>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         WHY CHOOSE US
+         ============================================================ -->
+    <section class="why-us" aria-labelledby="why-heading">
+      <div class="container">
+        <div class="why-us-inner">
+
+          <div class="why-us-image reveal-left">
+            <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=800&q=80" alt="A couple looking out over a scenic mountain road during a WanderLux travel experience" loading="lazy" />
+            <div class="why-us-badge glass-card">
+              <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+              <div>
+                <strong>100% Secure</strong>
+                <span>Booking Guaranteed</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="why-us-content reveal-right">
+            <p class="section-eyebrow"><i class="fa-solid fa-gem" aria-hidden="true"></i> Why WanderLux</p>
+            <h2 id="why-heading" class="section-title">We Don't Just Plan Trips. <em>We Create Memories.</em></h2>
+            <p class="why-us-lead">For over 18 years, WanderLux has been Australia's most trusted name in luxury travel. Every itinerary is built from scratch by an expert who has actually been there.</p>
+
+            <ul class="why-list" role="list">
+              <li class="why-item">
+                <div class="why-item-icon" aria-hidden="true"><i class="fa-solid fa-check"></i></div>
+                <div>
+                  <strong>Bespoke Itineraries</strong>
+                  <p>No two WanderLux journeys are the same. Every trip is tailored to your interests, pace, and budget.</p>
+                </div>
+              </li>
+              <li class="why-item">
+                <div class="why-item-icon" aria-hidden="true"><i class="fa-solid fa-check"></i></div>
+                <div>
+                  <strong>24/7 Concierge Support</strong>
+                  <p>Our travel specialists are available around the clock — before, during, and after your journey.</p>
+                </div>
+              </li>
+              <li class="why-item">
+                <div class="why-item-icon" aria-hidden="true"><i class="fa-solid fa-check"></i></div>
+                <div>
+                  <strong>Best Price Promise</strong>
+                  <p>We match or beat any comparable package. Luxury travel shouldn't come at a premium price tag.</p>
+                </div>
+              </li>
+              <li class="why-item">
+                <div class="why-item-icon" aria-hidden="true"><i class="fa-solid fa-check"></i></div>
+                <div>
+                  <strong>Trusted Local Partners</strong>
+                  <p>Our global network of vetted guides and suppliers ensures seamless experiences on the ground.</p>
+                </div>
+              </li>
+            </ul>
+
+            <div class="why-us-actions">
+              <a href="about.html" class="btn-primary" aria-label="Learn more about WanderLux">Our Story</a>
+              <a href="appointment.html" class="btn-outline" aria-label="Request an appointment">Book a Consultation</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         TESTIMONIALS
+         ============================================================ -->
+    <section class="testimonials" aria-labelledby="testimonials-heading">
+      <div class="container">
+
+        <div class="section-header reveal-up">
+          <p class="section-eyebrow"><i class="fa-solid fa-quote-left" aria-hidden="true"></i> Traveller Stories</p>
+          <h2 id="testimonials-heading" class="section-title">What Our Guests Say</h2>
+          <p class="section-subtitle">Real experiences from real travellers who trusted WanderLux to deliver the extraordinary.</p>
+        </div>
+
+        <div class="testimonials-track" id="testimonials-track" role="region" aria-label="Testimonials carousel">
+
+          <div class="testimonial-card glass-card reveal-up" aria-label="Testimonial from Sarah M.">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars" role="img">
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+            </div>
+            <blockquote class="testimonial-text">
+              "Our Maldives honeymoon was beyond anything we imagined. The private overwater villa, the bioluminescent plankton swim at midnight — WanderLux thought of every single detail."
+            </blockquote>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop&crop=face" alt="Portrait of Sarah M., WanderLux guest from Sydney" class="author-avatar" loading="lazy" />
+              <div class="author-info">
+                <strong>Sarah M.</strong>
+                <span>Sydney, Australia</span>
+              </div>
+              <div class="testimonial-trip">
+                <i class="fa-solid fa-location-dot" aria-hidden="true"></i> Maldives
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card glass-card reveal-up" style="--delay: 0.15s" aria-label="Testimonial from James & Rachel K.">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars" role="img">
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+            </div>
+            <blockquote class="testimonial-text">
+              "The Japan itinerary was perfectly paced — we never felt rushed. Our guide Yuki was extraordinary. We'll be booking with WanderLux again for our next anniversary trip."
+            </blockquote>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face" alt="Portrait of James K., WanderLux guest from Melbourne" class="author-avatar" loading="lazy" />
+              <div class="author-info">
+                <strong>James & Rachel K.</strong>
+                <span>Melbourne, Australia</span>
+              </div>
+              <div class="testimonial-trip">
+                <i class="fa-solid fa-location-dot" aria-hidden="true"></i> Japan
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card glass-card reveal-up" style="--delay: 0.3s" aria-label="Testimonial from Priya N.">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars" role="img">
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+            </div>
+            <blockquote class="testimonial-text">
+              "I was nervous about solo travel, but WanderLux made me feel completely safe. The Santorini package was flawless — every transfer, every restaurant, a hidden gem. Absolutely outstanding."
+            </blockquote>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop&crop=face" alt="Portrait of Priya N., WanderLux guest from Brisbane" class="author-avatar" loading="lazy" />
+              <div class="author-info">
+                <strong>Priya N.</strong>
+                <span>Brisbane, Australia</span>
+              </div>
+              <div class="testimonial-trip">
+                <i class="fa-solid fa-location-dot" aria-hidden="true"></i> Santorini
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         TRIP COST CALCULATOR TEASER
+         ============================================================ -->
+    <section class="calculator-teaser" aria-labelledby="calc-heading">
+      <div class="calculator-teaser-bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="calculator-teaser-inner">
+          <div class="reveal-left">
+            <p class="section-eyebrow light"><i class="fa-solid fa-calculator" aria-hidden="true"></i> Plan Your Budget</p>
+            <h2 id="calc-heading" class="section-title light">How Much Will Your <em>Dream Trip</em> Cost?</h2>
+            <p class="calc-teaser-text">Use our interactive Trip Cost Calculator to get an instant estimate — adjust destinations, hotel class, flight type, tour add-ons, and more in real time.</p>
+            <ul class="calc-features" role="list">
+              <li><i class="fa-solid fa-check-circle" aria-hidden="true"></i> Flights, hotels, tours &amp; transfers</li>
+              <li><i class="fa-solid fa-check-circle" aria-hidden="true"></i> Multiple destinations and durations</li>
+              <li><i class="fa-solid fa-check-circle" aria-hidden="true"></i> Instant PDF quote download</li>
+              <li><i class="fa-solid fa-check-circle" aria-hidden="true"></i> No sign-up required</li>
+            </ul>
+            <a href="calculator.html" class="btn-primary" aria-label="Go to the trip cost calculator">Try the Calculator <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </div>
+          <div class="calculator-teaser-visual reveal-right glass-card" aria-hidden="true">
+            <div class="calc-preview">
+              <div class="calc-preview-row">
+                <span>Destination</span><strong>Santorini, Greece</strong>
+              </div>
+              <div class="calc-preview-row">
+                <span>Duration</span><strong>7 nights</strong>
+              </div>
+              <div class="calc-preview-row">
+                <span>Travellers</span><strong>2 adults</strong>
+              </div>
+              <div class="calc-preview-row">
+                <span>Hotel Class</span><strong>5 Star</strong>
+              </div>
+              <div class="calc-preview-row">
+                <span>Flights</span><strong>Business Class</strong>
+              </div>
+              <div class="calc-preview-divider"></div>
+              <div class="calc-preview-total">
+                <span>Estimated Total</span>
+                <strong class="calc-preview-price">$8,490</strong>
+              </div>
+              <div class="calc-preview-note">* Indicative estimate. Final price confirmed upon booking.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         NEWSLETTER SECTION
+         ============================================================ -->
+    <section class="newsletter" aria-labelledby="newsletter-heading">
+      <div class="container">
+        <div class="newsletter-inner reveal-up">
+          <div class="newsletter-content">
+            <i class="fa-regular fa-paper-plane newsletter-icon" aria-hidden="true"></i>
+            <h2 id="newsletter-heading" class="newsletter-title">Get Exclusive Travel Deals</h2>
+            <p class="newsletter-subtitle">Join 24,000+ travellers receiving early access to flash sales, hidden gems, and seasonal offers. No spam, ever.</p>
+          </div>
+          <form class="newsletter-form" id="newsletter-form" novalidate aria-label="Newsletter subscription form">
+            <div class="newsletter-input-group">
+              <label for="newsletter-email" class="sr-only">Your email address</label>
+              <input
+                type="email"
+                id="newsletter-email"
+                name="email"
+                placeholder="Enter your email address"
+                required
+                aria-required="true"
+                aria-describedby="newsletter-error"
+              />
+              <button type="submit" class="btn-primary" aria-label="Subscribe to newsletter">
+                Subscribe <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </button>
+            </div>
+            <p id="newsletter-error" class="newsletter-error" role="alert" aria-live="polite"></p>
+            <p class="newsletter-privacy">
+              <i class="fa-solid fa-lock" aria-hidden="true"></i>
+              We respect your privacy. Unsubscribe anytime.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-main">
+      <div class="container">
+        <div class="footer-grid">
+
+          <!-- Brand Column -->
+          <div class="footer-col footer-brand">
+            <a href="index.html" class="footer-logo" aria-label="WanderLux Home">
+              <i class="fa-solid fa-compass" aria-hidden="true"></i>
+              <span>WANDER<span class="logo-accent">LUX</span></span>
+            </a>
+            <p class="footer-tagline">Crafting extraordinary journeys for the discerning traveller since 2006. Your world-class adventure awaits.</p>
+            <div class="footer-socials" aria-label="WanderLux social media links">
+              <a href="#" class="social-link" aria-label="WanderLux on Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+              <a href="#" class="social-link" aria-label="WanderLux on Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+              <a href="#" class="social-link" aria-label="WanderLux on Twitter/X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+              <a href="#" class="social-link" aria-label="WanderLux on YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+              <a href="#" class="social-link" aria-label="WanderLux on LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+            </div>
+          </div>
+
+          <!-- Quick Links -->
+          <nav class="footer-col" aria-label="Quick links">
+            <h3 class="footer-col-title">Quick Links</h3>
+            <ul class="footer-links" role="list">
+              <li><a href="index.html" class="footer-link">Home</a></li>
+              <li><a href="services.html" class="footer-link">Our Services</a></li>
+              <li><a href="calculator.html" class="footer-link">Trip Calculator</a></li>
+              <li><a href="appointment.html" class="footer-link">Book Appointment</a></li>
+              <li><a href="about.html" class="footer-link">About Us</a></li>
+              <li><a href="contact.html" class="footer-link">Contact</a></li>
+            </ul>
+          </nav>
+
+          <!-- Services Links -->
+          <nav class="footer-col" aria-label="Our services">
+            <h3 class="footer-col-title">Our Services</h3>
+            <ul class="footer-links" role="list">
+              <li><a href="services.html#holiday-packages" class="footer-link">Holiday Packages</a></li>
+              <li><a href="services.html#guided-tours" class="footer-link">Guided Tours</a></li>
+              <li><a href="services.html#flights" class="footer-link">Flights</a></li>
+              <li><a href="services.html#hotels" class="footer-link">Hotels</a></li>
+              <li><a href="services.html#honeymoon" class="footer-link">Honeymoon Packages</a></li>
+              <li><a href="services.html#custom" class="footer-link">Custom Planning</a></li>
+            </ul>
+          </nav>
+
+          <!-- Contact Info -->
+          <div class="footer-col">
+            <h3 class="footer-col-title">Get In Touch</h3>
+            <address class="footer-contact" aria-label="WanderLux contact information">
+              <div class="footer-contact-item">
+                <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                <span>Level 12, 1 Collins Street<br />Melbourne VIC 3000, Australia</span>
+              </div>
+              <div class="footer-contact-item">
+                <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                <a href="tel:+61398761234">+61 3 9876 1234</a>
+              </div>
+              <div class="footer-contact-item">
+                <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+                <a href="mailto:hello@wanderlux.com.au">hello@wanderlux.com.au</a>
+              </div>
+              <div class="footer-contact-item">
+                <i class="fa-regular fa-clock" aria-hidden="true"></i>
+                <span>Mon–Fri: 9am–6pm AEST<br />Sat: 10am–4pm AEST</span>
+              </div>
+            </address>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+      <div class="container">
+        <div class="footer-bottom-inner">
+          <p class="footer-copy">&copy; 2025 WanderLux Travel Agency. All rights reserved. ABN 12 345 678 901</p>
+          <nav class="footer-legal" aria-label="Legal links">
+            <a href="#" class="footer-legal-link">Privacy Policy</a>
+            <span aria-hidden="true">·</span>
+            <a href="#" class="footer-legal-link">Terms &amp; Conditions</a>
+            <span aria-hidden="true">·</span>
+            <a href="#" class="footer-legal-link">Sitemap</a>
+          </nav>
+          <div class="footer-payments" aria-label="Accepted payment methods">
+            <i class="fa-brands fa-cc-visa" aria-label="Visa" title="Visa"></i>
+            <i class="fa-brands fa-cc-mastercard" aria-label="Mastercard" title="Mastercard"></i>
+            <i class="fa-brands fa-cc-amex" aria-label="American Express" title="American Express"></i>
+            <i class="fa-brands fa-cc-paypal" aria-label="PayPal" title="PayPal"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       SCRIPTS
+       ============================================================ -->
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/validation.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,702 @@
+
+
+/* ============================================================
+   1. MOBILE STYLES (0 - 640px) — BASE STYLES
+   ============================================================ */
+
+/* Body & Base */
+body {
+  font-size: 16px;
+}
+
+/* Navigation */
+.nav-links {
+  display: none;
+}
+
+.hamburger {
+  display: block;
+}
+
+.mobile-menu {
+  position: fixed;
+  top: var(--nav-height);
+  right: 0;
+  width: 100%;
+  max-width: 280px;
+  height: calc(100vh - var(--nav-height));
+  background: var(--clr-navy);
+  box-shadow: var(--shadow-lg);
+  z-index: 998;
+}
+
+.mobile-nav-links {
+  padding: var(--space-2xl) var(--space-lg);
+}
+
+.mobile-nav-link {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  padding: var(--space-md);
+  color: var(--clr-text-light);
+  text-decoration: none;
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  border-radius: var(--radius-md);
+  transition: background var(--trans-fast), color var(--trans-fast);
+}
+
+.mobile-nav-link:hover,
+.mobile-nav-link[aria-current="page"] {
+  background: rgba(201, 168, 76, 0.10);
+  color: var(--clr-gold);
+}
+
+/* Hero Section */
+.hero {
+  min-height: 100vh;
+  padding-top: var(--nav-height);
+}
+
+.hero-content {
+  padding: var(--space-2xl) 0;
+}
+
+.hero-headline {
+  font-size: var(--fs-4xl);
+  line-height: 1.2;
+  margin-bottom: var(--space-lg);
+}
+
+.hero-subtext {
+  font-size: var(--fs-base);
+  margin-bottom: var(--space-lg);
+}
+
+.hero-actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  margin-bottom: var(--space-2xl);
+}
+
+.hero-search {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.search-field {
+  position: relative;
+  width: 100%;
+}
+
+.search-field input,
+.search-field select {
+  width: 100%;
+  padding-left: 2.8rem;
+}
+
+.search-icon {
+  position: absolute;
+  left: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--clr-text-muted);
+  pointer-events: none;
+}
+
+.btn-search {
+  width: 100%;
+  margin-top: var(--space-md);
+}
+
+/* Sections Padding */
+section {
+  padding: var(--space-3xl) 0;
+}
+
+/* Grid Layouts Mobile */
+.stats-grid {
+  grid-template-columns: 1fr;
+  gap: var(--space-lg);
+}
+
+.stat-card {
+  padding: var(--space-lg);
+}
+
+.destinations-grid {
+  grid-template-columns: 1fr;
+  gap: var(--space-lg);
+}
+
+.dest-card--large {
+  grid-column: 1;
+}
+
+.services-grid {
+  grid-template-columns: 1fr;
+  gap: var(--space-lg);
+}
+
+.service-card {
+  padding: var(--space-lg);
+}
+
+/* Why Us Section */
+.why-us-inner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xl);
+}
+
+.why-us-image {
+  order: 2;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  max-height: 300px;
+}
+
+.why-us-content {
+  order: 1;
+}
+
+/* Testimonials Carousel */
+.testimonials-track {
+  display: flex;
+  overflow-x: auto;
+  gap: var(--space-lg);
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: var(--space-lg);
+}
+
+.testimonial-card {
+  flex: 0 0 100%;
+  scroll-snap-align: start;
+  min-width: 100%;
+}
+
+/* Calculator Teaser */
+.calculator-teaser-inner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xl);
+}
+
+.calculator-teaser-visual {
+  order: 2;
+  padding: var(--space-lg);
+  border-radius: var(--radius-lg);
+}
+
+/* Newsletter */
+.newsletter-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  width: 100%;
+}
+
+.newsletter-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.newsletter-input-group input {
+  width: 100%;
+}
+
+.newsletter-input-group button {
+  width: 100%;
+}
+
+/* Footer */
+.footer-grid {
+  grid-template-columns: 1fr;
+  gap: var(--space-2xl);
+}
+
+.footer-bottom-inner {
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  text-align: center;
+  gap: var(--space-lg);
+}
+
+.footer-payments {
+  width: 100%;
+  justify-content: center;
+}
+
+/* Typography Scaling */
+h1 {
+  font-size: var(--fs-3xl);
+}
+
+h2 {
+  font-size: var(--fs-2xl);
+}
+
+h3 {
+  font-size: var(--fs-xl);
+}
+
+/* Buttons */
+.btn-primary,
+.btn-ghost,
+.btn-outline {
+  width: 100%;
+  max-width: 100%;
+}
+
+/* Slider Controls */
+.slider-controls {
+  flex-direction: column;
+  gap: var(--space-lg);
+  align-items: center;
+}
+
+.slider-btn {
+  width: 40px;
+  height: 40px;
+}
+
+/* ============================================================
+   2. TABLET STYLES (641px - 1024px)
+   ============================================================ */
+
+@media (min-width: 641px) {
+  
+  /* Navigation */
+  .hamburger {
+    display: none;
+  }
+
+  .nav-links {
+    display: flex;
+  }
+
+  .mobile-menu {
+    display: none;
+  }
+
+  /* Hero */
+  .hero-headline {
+    font-size: var(--fs-5xl);
+  }
+
+  .hero-search {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr auto;
+    gap: var(--space-md);
+    align-items: flex-end;
+  }
+
+  .btn-search {
+    width: auto;
+    margin-top: 0;
+  }
+
+  /* Grid Layouts */
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-2xl);
+  }
+
+  .destinations-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-xl);
+  }
+
+  .dest-card--large {
+    grid-column: 2;
+    grid-row: 1 / 3;
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-xl);
+  }
+
+  /* Why Us */
+  .why-us-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-3xl);
+    align-items: center;
+  }
+
+  .why-us-image {
+    order: 0;
+    max-height: 100%;
+  }
+
+  .why-us-content {
+    order: 0;
+  }
+
+  /* Calculator Teaser */
+  .calculator-teaser-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-3xl);
+    align-items: center;
+  }
+
+  .calculator-teaser-visual {
+    order: 0;
+  }
+
+  /* Newsletter */
+  .newsletter-form {
+    flex-direction: row;
+  }
+
+  .newsletter-input-group {
+    display: flex;
+    flex-direction: row;
+    gap: var(--space-sm);
+    flex: 1;
+  }
+
+  .newsletter-input-group input {
+    flex: 1;
+  }
+
+  .newsletter-input-group button {
+    width: auto;
+  }
+
+  /* Footer */
+  .footer-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .footer-bottom-inner {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  /* Typography */
+  h1 {
+    font-size: var(--fs-4xl);
+  }
+
+  h2 {
+    font-size: var(--fs-3xl);
+  }
+
+  /* Buttons */
+  .btn-primary,
+  .btn-ghost,
+  .btn-outline {
+    width: auto;
+  }
+
+  .btn-search {
+    padding: 0.75rem 1.5rem;
+  }
+
+  /* Slider */
+  .slider-controls {
+    flex-direction: row;
+  }
+}
+
+/* ============================================================
+   3. DESKTOP STYLES (1025px+)
+   ============================================================ */
+
+@media (min-width: 1025px) {
+
+  /* Hero */
+  .hero {
+    min-height: 100vh;
+  }
+
+  .hero-headline {
+    font-size: var(--fs-hero);
+  }
+
+  .hero-search {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr) auto;
+    gap: var(--space-md);
+    align-items: flex-end;
+  }
+
+  /* Grid Layouts */
+  .stats-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-2xl);
+  }
+
+  .destinations-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-xl);
+  }
+
+  .dest-card--large {
+    grid-column: 3;
+    grid-row: 1 / 3;
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-xl);
+  }
+
+  /* Service Cards */
+  .service-card {
+    padding: var(--space-2xl) var(--space-lg);
+  }
+
+  /* Testimonials */
+  .testimonials-track {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    overflow-x: visible;
+    gap: var(--space-xl);
+  }
+
+  .testimonial-card {
+    flex: 1;
+    min-width: auto;
+    scroll-snap-align: unset;
+  }
+
+  /* Typography */
+  h1 {
+    font-size: var(--fs-5xl);
+  }
+
+  h2 {
+    font-size: var(--fs-4xl);
+  }
+
+  h3 {
+    font-size: var(--fs-2xl);
+  }
+
+  /* Newsletter */
+  .newsletter-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-2xl);
+    align-items: center;
+  }
+
+  .newsletter-form {
+    flex-direction: row;
+  }
+
+  /* Footer */
+  .footer-grid {
+    grid-template-columns: 1.6fr 1fr 1fr 1.4fr;
+  }
+}
+
+/* ============================================================
+   4. LARGE DESKTOP (1400px+)
+   ============================================================ */
+
+@media (min-width: 1400px) {
+  :root {
+    --fs-hero: 5.5rem;
+    --container-max: 1400px;
+  }
+
+  .destinations-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .dest-card--large {
+    grid-column: 2 / 4;
+    grid-row: 1 / 3;
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+
+/* ============================================================
+   5. SMALL MOBILE (320px - 480px)
+   ============================================================ */
+
+@media (max-width: 480px) {
+
+  :root {
+    --fs-hero: clamp(1.8rem, 5vw, 2.5rem);
+    --space-2xl: 2rem;
+    --space-3xl: 2.5rem;
+    --container-pad: clamp(0.75rem, 3vw, 1rem);
+  }
+
+  .hero-headline {
+    font-size: var(--fs-3xl);
+    margin-bottom: var(--space-md);
+  }
+
+  .hero-eyebrow {
+    font-size: var(--fs-xs);
+  }
+
+  .section-eyebrow {
+    font-size: var(--fs-xs);
+  }
+
+  section {
+    padding: var(--space-2xl) 0;
+  }
+
+  .hero-search {
+    flex-direction: column;
+  }
+
+  .hero-actions {
+    gap: var(--space-sm);
+  }
+
+  .btn-primary,
+  .btn-ghost,
+  .btn-outline,
+  .btn-card {
+    padding: 0.6rem 1.2rem;
+    font-size: var(--fs-xs);
+  }
+
+  .btn-search {
+    padding: 0.6rem 1.2rem;
+  }
+
+  .testimonials-track {
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .footer-bottom-inner {
+    text-align: center;
+  }
+
+  .footer-legal {
+    justify-content: center;
+    width: 100%;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+  }
+
+  .btn-primary,
+  .btn-ghost {
+    width: 100%;
+  }
+}
+
+/* ============================================================
+   6. LANDSCAPE MODE ADJUSTMENTS
+   ============================================================ */
+
+@media (orientation: landscape) and (max-height: 700px) {
+  .hero {
+    min-height: auto;
+    height: auto;
+  }
+
+  .hero-search {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  section {
+    padding: var(--space-2xl) 0;
+  }
+}
+
+/* ============================================================
+   7. HIGH DPI DISPLAYS (Retina)
+   ============================================================ */
+
+@media (min-resolution: 192dpi) {
+  img {
+    image-rendering: -webkit-optimize-contrast;
+  }
+}
+
+/* ============================================================
+   8. TOUCH DEVICE OPTIMIZATIONS
+   ============================================================ */
+
+@media (hover: none) and (pointer: coarse) {
+  
+  /* Larger touch targets on mobile */
+  a,
+  button {
+    min-height: 44px;
+    min-width: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* Remove hover states on touch */
+  .dest-card:hover,
+  .service-card:hover,
+  .testimonial-card:hover {
+    transform: none;
+  }
+
+  /* Simplified animations on touch */
+  * {
+    transition-duration: 100ms !important;
+  }
+}
+
+/* ============================================================
+   9. PRINT STYLES
+   ============================================================ */
+
+@media print {
+  
+  body {
+    background: white;
+    color: black;
+  }
+
+  nav,
+  #back-to-top,
+  .newsletter,
+  .hero-search {
+    display: none !important;
+  }
+
+  a {
+    text-decoration: underline;
+  }
+
+  img {
+    max-width: 100%;
+  }
+
+  section {
+    page-break-inside: avoid;
+  }
+
+  h1, h2, h3 {
+    page-break-after: avoid;
+  }
+}
+
+/* ============================================================
+   10. DARK MODE SUPPORT (Optional)
+   ============================================================ */
+
+@media (prefers-color-scheme: dark) {
+  /* Styles already optimized for dark mode using CSS variables */
+}
